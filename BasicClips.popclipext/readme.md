@@ -20,18 +20,23 @@ pluginkit -e use -i BasicAppleGuy.BasicClips.ShareExtension
 
 ## Use
 
-Select something, click the paperclip, then press ⌘↩ to save the clip.
+Select something, click an icon, then press ⌘↩ to save the clip.
 
-| Selection | What is saved |
-| --- | --- |
-| Text | A text clip |
-| Only a web address | A link |
-| Text that contains a web address | The link. The full text is copied, so you can paste it into Notes. |
-| Anything in a browser, with **Shift** held as you click | A link to the page. The selected text is copied, so you can paste it into Notes. |
+| Icon | Selection | What is saved |
+| --- | --- | --- |
+| Paperclip | Text | A text clip |
+| Paperclip | Only a web address | A link |
+| Paperclip | Text that contains a web address | The link. The full text is copied, so you can paste it into Notes. |
+| Globe | Text on a web page | A link to the page. The selected text is copied, so you can paste it into Notes. |
 
-BasicClips keeps only the link when it receives text with a web address in it. That is why the extension copies the text in those cases, which replaces what was on your clipboard.
+The globe appears only in browsers that PopClip can read the page address from. Holding **Shift** as you click the paperclip does the same as the globe.
 
-Shift-click needs a browser that PopClip can read the page address from. Elsewhere it works like a normal click.
+BasicClips can't receive a link and text together. That is why the extension copies the text in those cases, which replaces what was on your clipboard.
+
+## Settings
+
+- **Show page icon in browsers**: turn off to hide the globe. Shift-click still works.
+- **Copy text for Notes**: turn off to leave your clipboard alone. BasicClips then gets only the link.
 
 ## Privacy
 
